@@ -3,7 +3,8 @@
 import { useEffect, useState } from "react";
 import { navLinks } from "@/lib/content";
 
-export default function Nav() {
+export default function Nav({ linkPrefix = "" }: { linkPrefix?: string }) {
+  // On sub-pages (e.g. a case study) section links point back to the home page: linkPrefix="/".
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -31,7 +32,7 @@ export default function Nav() {
       }`}
     >
       <a
-        href="#top"
+        href={linkPrefix ? linkPrefix : "#top"}
         className="border-[1.5px] border-ink px-2.5 py-1 font-mono text-lg font-semibold tracking-wide"
       >
         JB
@@ -59,7 +60,7 @@ export default function Nav() {
         {navLinks.map((link) => (
           <a
             key={link.href}
-            href={link.href}
+            href={`${linkPrefix}${link.href}`}
             onClick={() => setOpen(false)}
             className="group relative flex items-center gap-2 font-mono text-xl text-ink md:text-sm md:tracking-wide"
           >

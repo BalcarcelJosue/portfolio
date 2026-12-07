@@ -123,6 +123,14 @@ export default function FeaturedProjects() {
                   </li>
                 ))}
               </ul>
+              {project.linkHref && (
+                <a
+                  href={project.linkHref}
+                  className="mt-6 inline-block border-b-[1.5px] border-ink pb-0.5 font-mono text-sm text-ink transition-colors hover:border-blueprint hover:text-blueprint"
+                >
+                  {project.linkLabel ?? "Read more"} →
+                </a>
+              )}
             </div>
           </motion.article>
         ))}

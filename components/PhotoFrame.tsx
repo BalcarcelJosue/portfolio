@@ -10,6 +10,8 @@ type PhotoFrameProps = {
   aspectRatio?: string;
   dark?: boolean;
   className?: string;
+  /** next/image sizes hint; defaults to the card size used on the home page */
+  sizes?: string;
 };
 
 const aspectClass = {
@@ -28,6 +30,7 @@ export default function PhotoFrame({
   aspectRatio,
   dark = false,
   className = "",
+  sizes = "(min-width: 768px) 400px, 100vw",
 }: PhotoFrameProps) {
   return (
     <div
@@ -64,7 +67,7 @@ export default function PhotoFrame({
           src={src}
           alt={label}
           fill
-          sizes="(min-width: 768px) 400px, 100vw"
+          sizes={sizes}
           className="object-cover"
         />
       ) : (
