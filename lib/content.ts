@@ -221,7 +221,7 @@ export const buildLog: BuildLogEntry[] = [
     status: "competed" as BuildLogStatus,
     statusLabel: "NHRL — August 2023",
     photoLabel: "Shuffler locomotion bench test",
-    videoSrc: "/videos/melvin-v5-shuffler.mp4",
+    videoSrc: "/videos/melvin-v5-shuffler-web.mp4",
     videoPoster: "/images/shuffler-poster.jpg",
     videoLabel: "Shuffler locomotion bench test",
     videoPosition: "50% 22%",
