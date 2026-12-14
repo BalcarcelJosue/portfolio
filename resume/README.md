@@ -2,8 +2,8 @@
 
 Source for `public/resume.pdf` (Jake's Resume layout).
 
-Rebuild after editing `resume.tex` (needs `brew install tectonic`):
+Rebuild after editing `resume.tex` (needs `brew install tectonic`), from the project folder:
 
-    tectonic -X compile resume/resume.tex --outdir public && mv public/resume.pdf public/resume.pdf
+    tectonic -X compile resume/resume.tex --outdir public
 
-Check it is still one page: `pdfinfo public/resume.pdf | grep Pages`.
+Then check it is still one page: `pdfinfo public/resume.pdf | grep Pages`.
