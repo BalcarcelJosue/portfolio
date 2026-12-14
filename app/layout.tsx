@@ -47,7 +47,7 @@ export default function RootLayout({
       <body className="antialiased">
         <a
           href="#main"
-          className="sr-only z-1000 bg-ink px-4 py-3 font-mono text-sm text-paper focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+          className="sr-only z-1000 bg-ink font-mono text-sm text-paper focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:px-4 focus:py-3"
         >
           Skip to content
         </a>

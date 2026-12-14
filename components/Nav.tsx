@@ -48,7 +48,7 @@ export default function Nav() {
         aria-expanded={open}
         aria-controls="site-menu"
         onClick={() => setOpen((v) => !v)}
-        className="-my-2 -mr-2.5 flex h-11 w-11 flex-col items-center justify-center gap-1.5 md:hidden"
+        className="-my-2 -mr-1.5 flex h-11 w-11 flex-col items-center justify-center gap-1.5 md:hidden"
       >
         <span
           className={`h-0.5 w-6 bg-ink transition-transform ${open ? "translate-y-2 rotate-45" : ""}`}
