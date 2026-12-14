@@ -15,8 +15,13 @@ export default function Nav() {
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    if (open) window.addEventListener("keydown", onKey);
     return () => {
       document.body.style.overflow = "";
+      window.removeEventListener("keydown", onKey);
     };
   }, [open]);
 
@@ -38,9 +43,12 @@ export default function Nav() {
       </a>
 
       <button
-        aria-label="Toggle menu"
+        type="button"
+        aria-label={open ? "Close menu" : "Open menu"}
+        aria-expanded={open}
+        aria-controls="site-menu"
         onClick={() => setOpen((v) => !v)}
-        className="flex flex-col gap-1.5 p-1 md:hidden"
+        className="-my-2 -mr-2.5 flex h-11 w-11 flex-col items-center justify-center gap-1.5 md:hidden"
       >
         <span
           className={`h-0.5 w-6 bg-ink transition-transform ${open ? "translate-y-2 rotate-45" : ""}`}
@@ -52,8 +60,9 @@ export default function Nav() {
       </button>
 
       <div
-        className={`fixed inset-x-0 top-[65px] bottom-0 flex flex-col items-start gap-7 bg-paper px-6 py-10 transition-transform duration-300 md:static md:flex-row md:items-center md:gap-9 md:bg-transparent md:p-0 md:transition-none ${
-          open ? "translate-x-0" : "translate-x-full md:translate-x-0"
+        id="site-menu"
+        className={`fixed inset-x-0 top-[65px] bottom-0 flex flex-col items-start gap-7 bg-paper px-6 py-10 transition-[transform,visibility] duration-300 md:visible md:static md:flex-row md:items-center md:gap-9 md:bg-transparent md:p-0 md:transition-none ${
+          open ? "visible translate-x-0" : "invisible translate-x-full md:translate-x-0"
         }`}
       >
         {navLinks.map((link) => (
@@ -71,7 +80,7 @@ export default function Nav() {
         <a
           href="#contact"
           onClick={() => setOpen(false)}
-          className="mt-3 border border-ink bg-ink px-4 py-2 font-mono text-sm text-paper transition-colors hover:border-blueprint hover:bg-blueprint md:mt-0"
+          className="mt-3 border border-ink bg-ink px-4 py-2 font-mono text-sm text-paper transition hover:border-blueprint hover:bg-blueprint active:scale-[0.98] active:border-[#163f5c] active:bg-[#163f5c] md:mt-0"
         >
           Contact
         </a>
