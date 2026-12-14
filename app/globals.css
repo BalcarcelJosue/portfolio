@@ -8,9 +8,14 @@
   --blueprint-bright: #2e6da4;
   --hazard: #e8a93d;
   --steel: #8b8d93;
+  /* Grey for text on the light paper background (5.6:1); --steel stays for lines and dark sections */
+  --steel-text: #5f6168;
   --steel-line: #d8d5cc;
   --ok: #3d7a5c;
   --fail: #b3492e;
+  /* Status colours lifted for text on the dark build-log cards (≥4.9:1) */
+  --ok-on-dark: #4f9a74;
+  --fail-on-dark: #db6a49;
 }
 
 @theme inline {
@@ -21,9 +26,12 @@
   --color-blueprint-bright: var(--blueprint-bright);
   --color-hazard: var(--hazard);
   --color-steel: var(--steel);
+  --color-steel-text: var(--steel-text);
   --color-steel-line: var(--steel-line);
   --color-ok: var(--ok);
   --color-fail: var(--fail);
+  --color-ok-on-dark: var(--ok-on-dark);
+  --color-fail-on-dark: var(--fail-on-dark);
   --font-display: "Space Grotesk", sans-serif;
   --font-body: "Inter", sans-serif;
   --font-mono: "JetBrains Mono", monospace;

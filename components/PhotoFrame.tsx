@@ -72,7 +72,7 @@ export default function PhotoFrame({
           className={`max-w-[90%] border border-dashed px-2.5 py-1.5 font-mono text-xs ${
             dark
               ? "border-[#4A4F58] bg-[#1A1E25] text-[#7A7F88]"
-              : "border-steel bg-paper text-steel"
+              : "border-steel bg-paper text-steel-text"
           }`}
         >
           [ PHOTO: {label} ]

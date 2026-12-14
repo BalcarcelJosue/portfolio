@@ -63,7 +63,7 @@ export default function Nav() {
             onClick={() => setOpen(false)}
             className="group relative flex items-center gap-2 font-mono text-xl text-ink md:text-sm md:tracking-wide"
           >
-            <span className="text-xs text-steel">{link.num}</span>
+            <span className="text-xs text-steel-text">{link.num}</span>
             {link.label}
             <span className="absolute -bottom-0.5 left-0 hidden h-px w-0 bg-blueprint transition-all duration-250 group-hover:w-full md:block" />
           </a>

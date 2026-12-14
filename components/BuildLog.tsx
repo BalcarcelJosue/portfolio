@@ -5,8 +5,8 @@ import PhotoFrame from "./PhotoFrame";
 import { buildLog, type BuildLogStatus } from "@/lib/content";
 
 const statusColor: Record<BuildLogStatus, string> = {
-  competed: "text-ok",
-  failed: "text-fail",
+  competed: "text-ok-on-dark",
+  failed: "text-fail-on-dark",
   shelved: "text-steel",
   "in-progress": "text-hazard",
 };

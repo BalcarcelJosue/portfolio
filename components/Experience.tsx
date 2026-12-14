@@ -12,7 +12,7 @@ export default function Experience() {
         <h2 className="mb-4 font-display text-[clamp(32px,4vw,48px)] font-bold tracking-tight">
           Experience
         </h2>
-        <p className="max-w-[52ch] text-base text-steel">
+        <p className="max-w-[52ch] text-base text-steel-text">
           Internships, industry work, and where the tools got real.
         </p>
       </div>

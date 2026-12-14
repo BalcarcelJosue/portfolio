@@ -12,7 +12,7 @@ export default function FeaturedProjects() {
         <h2 className="mb-4 font-display text-[clamp(32px,4vw,48px)] font-bold tracking-tight">
           Featured Projects
         </h2>
-        <p className="text-base text-steel">
+        <p className="text-base text-steel-text">
           Two builds that best show how I think: iterate fast, fail informatively, fix the
           real problem.
         </p>
@@ -36,7 +36,7 @@ export default function FeaturedProjects() {
                 src={project.photoSrc}
                 aspect={project.photoAspect ?? "tall"}
               />
-              <span className="mt-2.5 block font-mono text-[11px] tracking-wide text-steel">
+              <span className="mt-2.5 block font-mono text-[11px] tracking-wide text-steel-text">
                 {project.figTag}
               </span>
             </div>
@@ -62,7 +62,7 @@ export default function FeaturedProjects() {
                     key={fact.label}
                     className="flex gap-2.5 border-b border-dotted border-steel-line pb-2 text-sm"
                   >
-                    <span className="min-w-[130px] font-mono text-[11px] tracking-wide text-steel uppercase">
+                    <span className="min-w-[130px] font-mono text-[11px] tracking-wide text-steel-text uppercase">
                       {fact.label}
                     </span>
                     {fact.value}
@@ -82,7 +82,7 @@ export default function FeaturedProjects() {
       </div>
 
       <div className="border-t border-steel-line pt-10">
-        <p className="mb-2 font-mono text-xs tracking-[0.08em] text-steel">OTHER PROJECTS</p>
+        <p className="mb-2 font-mono text-xs tracking-[0.08em] text-steel-text">OTHER PROJECTS</p>
         {otherProjects.map((project, i) => (
           <motion.article
             key={project.id}
@@ -100,7 +100,7 @@ export default function FeaturedProjects() {
                 src={project.photoSrc}
                 aspect={project.photoAspect ?? "square"}
               />
-              <span className="mt-2.5 block font-mono text-[11px] tracking-wide text-steel">
+              <span className="mt-2.5 block font-mono text-[11px] tracking-wide text-steel-text">
                 {project.figTag}
               </span>
             </div>
@@ -116,7 +116,7 @@ export default function FeaturedProjects() {
                     key={fact.label}
                     className="flex gap-2.5 border-b border-dotted border-steel-line pb-2 text-sm"
                   >
-                    <span className="min-w-[130px] font-mono text-[11px] tracking-wide text-steel uppercase">
+                    <span className="min-w-[130px] font-mono text-[11px] tracking-wide text-steel-text uppercase">
                       {fact.label}
                     </span>
                     {fact.value}

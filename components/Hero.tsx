@@ -126,7 +126,7 @@ export default function Hero() {
         >
           {heroSpecs.map((spec) => (
             <div key={spec.label} className="grid grid-cols-[110px_1fr] items-baseline gap-3">
-              <span className="font-mono text-[11px] tracking-wide text-steel">
+              <span className="font-mono text-[11px] tracking-wide text-steel-text">
                 {spec.label}
               </span>
               <span className="text-sm text-ink">{spec.value}</span>
@@ -142,7 +142,7 @@ export default function Hero() {
         className="relative z-10 order-first max-w-[280px] justify-self-center md:order-last md:max-w-none md:justify-self-auto"
       >
         <PhotoFrame label={profile.heroPhotoLabel} src={profile.heroPhotoSrc} aspect="tall" />
-        <span className="mt-2.5 block font-mono text-[11px] tracking-wide text-steel">
+        <span className="mt-2.5 block font-mono text-[11px] tracking-wide text-steel-text">
           FIG. 0 — PROFILE
         </span>
       </motion.div>
