@@ -270,7 +270,7 @@ export const experience: ExperienceEntry[] = [
     photoSrc: "/images/microfluidic-chip-schematic.svg",
     photoAspect: "square" as const,
     caption: "ILLUSTRATIVE SCHEMATIC, NOT A LAB PHOTO",
-    body: "Undergraduate researcher in Dr. Hyun Jung Kim’s lab, working alongside Dr. Domin Koh, Dr. Chao Liu, and Dr. Nam Than on microfluidic organ-on-a-chip devices: small platforms that recreate human organ function, such as the gut, to support biomedical research. Gaining hands-on experience in microfabrication, including photolithography and 3D printing, and applying mechanical design and CAD skills to device development.",
+    body: "Undergraduate researcher in Dr. Hyun Jung Kim’s lab, working on microfluidic organ-on-a-chip devices: small platforms that recreate human organ function, such as the gut, to support biomedical research. Gaining hands-on experience in microfabrication, including photolithography and 3D printing, and applying mechanical design and CAD skills to device development.",
     tags: ["Microfluidics", "Organ-on-a-Chip", "Microfabrication", "Photolithography"],
   },
   {
