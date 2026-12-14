@@ -27,12 +27,19 @@ export default function Experience() {
             transition={{ duration: 0.5, delay: i * 0.05 }}
             className="grid grid-cols-1 items-start gap-8 border-t border-steel-line py-10 md:grid-cols-[320px_1fr] md:gap-10"
           >
-            <PhotoFrame
-              label={job.photoLabel}
-              src={job.photoSrc}
-              aspect={job.photoAspect ?? "wide"}
-              aspectRatio={job.photoAspectRatio}
-            />
+            <div>
+              <PhotoFrame
+                label={job.photoLabel}
+                src={job.photoSrc}
+                aspect={job.photoAspect ?? "wide"}
+                aspectRatio={job.photoAspectRatio}
+              />
+              {job.caption && (
+                <span className="mt-2.5 block font-mono text-[11px] tracking-wide text-steel-text">
+                  {job.caption}
+                </span>
+              )}
+            </div>
             <div>
               <p className="mb-2.5 font-mono text-xs tracking-wide text-blueprint">
                 {job.meta}
