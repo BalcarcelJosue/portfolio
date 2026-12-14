@@ -21,7 +21,7 @@ export default function BuildLog() {
             Build Log: Melvin
           </h2>
           <p className="text-base text-[#A8ACB5]">
-            Seven iterations, NHRL 3lb class. Each entry is what actually happened, including
+            Seven revisions, NHRL 3 lb class. Each entry is what actually happened, including
             the failures.
           </p>
         </div>

@@ -8,14 +8,14 @@ export const profile = {
   tagline:
     "I design, machine, and break things on purpose. Then I fix them better.",
   subtagline:
-    "Combat robotics, CAD, and production engineering, documented like a lab notebook.",
+    "Combat robotics, CAD, and manufacturing design, documented like a lab notebook.",
   eyebrow: "MECHANICAL ENGINEERING — CASE WESTERN RESERVE UNIVERSITY",
   email: "jdb305@case.edu",
   linkedin: "https://www.linkedin.com/in/josuebalcarcel",
   resumeUrl: "/resume.pdf",
   location: "Cleveland, OH / Darien, CT",
   availability:
-    "Seeking Spring/Summer 2027 co-ops and full-time roles starting after May 2027 graduation.",
+    "Seeking Summer 2027 internships and co-ops, and full-time roles after my May 2027 graduation.",
   heroPhotoLabel: "Josué in the shop, holding a gear assembly",
   heroPhotoSrc: "/images/hero-portrait.jpg",
 };
@@ -31,8 +31,7 @@ export const heroSpecs = [
   },
   {
     label: "CURRENTLY",
-    value:
-      "Undergraduate researcher at Cleveland Clinic. Seeking Spring/Summer 2027 co-ops and full-time roles starting after May 2027 graduation.",
+    value: `Undergraduate researcher at Cleveland Clinic. ${profile.availability}`,
   },
 ];
 
@@ -56,16 +55,16 @@ export const featuredProjects: FeaturedProject[] = [
     id: "melvin",
     kicker: "NHRL COMBAT ROBOTICS — TEAM LEAD",
     title: "Melvin",
-    lede: "A 3lb combat robot rebuilt across seven iterations, from a first Fusion 360 model that never left the CAD file to a wheel-less shuffler version whose TPU chassis snagged an opponent's weapon and set their motor on fire.",
+    lede: "A 3 lb combat robot designed across seven revisions (V0–V6): five have competed, one is in the works. The line runs from a first Fusion 360 model that never left the CAD file to a wheel-less shuffler version whose TPU chassis snagged an opponent’s weapon and set their motor on fire.",
     facts: [
-      { label: "Weight class", value: "2 lb 15.9 oz (3lb limit)" },
-      { label: "Weapon", value: "Spinning drum, 1200kV brushless" },
-      { label: "Drive", value: "2× Fingertech Mega Spark 2300kV" },
+      { label: "Weight class", value: "3 lb class (V1 weighed in at 2 lb 15.9 oz)" },
+      { label: "Weapon", value: "Spinning drum (V1–V4), AR500 blades (V5)" },
+      { label: "Drive", value: "Wheels (V1–V4), shufflers (V5)" },
       { label: "Material evolution", value: "Aluminum → 3D-printed TPU" },
     ],
     linkLabel: "Read the full build log",
     linkHref: "#combat",
-    figTag: "FIG. 1 — MELVIN V5, NHRL 3LB CLASS",
+    figTag: "FIG. 1 — MELVIN V5, NHRL 3 LB CLASS",
     photoLabel: "Melvin V5 — orange TPU chassis, shufflers + AR500 blades",
     photoSrc: "/images/melvin-hero.jpg",
     photoAspect: "box",
@@ -156,7 +155,7 @@ export const buildLog: BuildLogEntry[] = [
     photoSrc: "/images/pre-melvin-cad.jpg",
     photoAspect: "wide" as const,
     body: [
-      "First combat robot design, and the first time I ever opened a CAD package. Fusion 360's interface was intuitive enough to self-teach the fundamentals (sketches, constraints, basic assemblies) while building this. Never manufactured: I didn't have the shop access or know-how yet to take it from screen to metal. But turning sketches into a working 3D model was the moment that confirmed mechanical engineering was the right call. The image is a screenshot straight from the working file, construction geometry, stray 55° dimension callout and all.",
+      "First combat robot design, and the first time I ever opened a CAD package. Fusion 360’s interface was intuitive enough to self-teach the fundamentals (sketches, constraints, basic assemblies) while building this. Never manufactured: I didn’t have the shop access or know-how yet to take it from screen to metal. But turning sketches into a working 3D model was the moment that confirmed mechanical engineering was the right call. The image is a screenshot straight from the working file, construction geometry, stray 55° dimension callout and all.",
     ],
   },
   {
@@ -164,14 +163,14 @@ export const buildLog: BuildLogEntry[] = [
     title: "Melvin V1",
     status: "competed" as BuildLogStatus,
     statusLabel: "NHRL — January 2023",
-    photoLabel: "Melvin V1 on the scale — 2 lb 15.9 oz, under the 3lb cap",
+    photoLabel: "Melvin V1 on the scale — 2 lb 15.9 oz, under the 3 lb cap",
     photoSrc: "/images/melvin-v1-scale.jpg",
     body: [
-      "First iteration to actually reach competition. Drive came from two Fingertech Mega Spark brushless motors (2300kV); the weapon, a spinning drum inspired by BattleBots' Minotaur, ran off a 1200kV brushless motor. Every motor, ESC, and the battery connected through bullet connectors for fast field repairs. Final weigh-in: 2 lb 15.9 oz, under the 3lb cap after trimming the weapon and bottom plate.",
+      "First iteration to actually reach competition. Drive came from two Fingertech Mega Spark brushless motors (2300kV); the weapon, a spinning drum inspired by BattleBots’ Minotaur, ran off a 1200kV brushless motor. Every motor, ESC, and the battery connected through bullet connectors for fast field repairs. Final weigh-in: 2 lb 15.9 oz, under the 3 lb cap after trimming the weapon and bottom plate.",
     ],
     detailLabel: "DESIGN PROCESS",
     list: [
-      "Aluminum sheet chassis: light, and easy to cut on my high school's laser CNC",
+      "Aluminum sheet chassis: light, and easy to cut on my high school’s laser CNC",
       "Simple rectangular chassis, prioritizing assembly speed over optimization",
       "All components sketched and modeled in Fusion 360",
     ],
@@ -181,7 +180,7 @@ export const buildLog: BuildLogEntry[] = [
     title: "Melvin V2",
     status: "competed" as BuildLogStatus,
     statusLabel: "NHRL — March 2023",
-    photoLabel: 'Melvin V2 head-on — yellow "MELVIN" nameplate',
+    photoLabel: "Melvin V2 head-on — yellow “MELVIN” nameplate",
     photoSrc: "/images/melvin-v2-front.jpg",
     photoLabel2: "Melvin V2 three-quarter view, drum forward",
     photoSrc2: "/images/melvin-v2-angle.jpg",
@@ -201,7 +200,7 @@ export const buildLog: BuildLogEntry[] = [
     ],
     detailLabel: "WHAT WENT WRONG",
     detailBody:
-      "On weapon spin-up and first contact, both 3D-printed bearing holders cracked, loosening the weapon and taking it out of the fight. The aluminum chassis picked up bends and dents too, a clear signal that the material and design margin weren't enough for what combat actually demands.",
+      "On weapon spin-up and first contact, both 3D-printed bearing holders cracked, loosening the weapon and taking it out of the fight. The aluminum chassis picked up bends and dents too, a clear signal that the material and design margin weren’t enough for what combat actually demands.",
   },
   {
     rev: "REV 4",
@@ -213,7 +212,7 @@ export const buildLog: BuildLogEntry[] = [
     photoLabel2: "Bare V4 TPU chassis fresh off the print bed",
     photoSrc2: "/images/melvin-v4-chassis-print.jpg",
     body: [
-      "The direct answer to V3's failure: chassis material switched from aluminum to 3D-printed TPU, trading rigidity for impact absorption. TPU flexes and dissipates energy instead of cracking. The weapon system got upgraded this round too. The material change proved itself in combat and set the template every version since has built on.",
+      "The direct answer to V3’s failure: chassis material switched from aluminum to 3D-printed TPU, trading rigidity for impact absorption. TPU flexes and dissipates energy instead of cracking. The weapon system got upgraded this round too. The material change proved itself in combat and set the template every version since has built on.",
     ],
   },
   {
@@ -228,11 +227,11 @@ export const buildLog: BuildLogEntry[] = [
     videoPosition: "50% 22%",
     body: [
       "The headline change: wheels were gone entirely, replaced by a shuffler locomotion system. NHRL awards a weight bonus for non-traditional locomotion, and Melvin cashed it in on thicker AR500 steel weapon blades with more strike surface, cut by SendCutSend and mounted on a timing pulley between the two blades.",
-      "The chassis kept V4's proven approach, printed as a single piece in 95A High-Speed TPU, with the inner back corners re-engineered so the shufflers slide in as self-contained modules. With no clear shuffler reference designs online, the mechanism took round after round of design-build-test, prototyped in PLA, with the final shuffler feet printed in TPU for traction in the arena.",
+      "The chassis kept V4’s proven approach, printed as a single piece in 95A High-Speed TPU, with the inner back corners re-engineered so the shufflers slide in as self-contained modules. With no clear shuffler reference designs online, the mechanism took round after round of design-build-test, prototyped in PLA, with the final shuffler feet printed in TPU for traction in the arena.",
     ],
     detailLabel: "AN UNPLANNED WIN",
     detailBody:
-      'The TPU chassis took multiple hits with only minimal damage, and a print imperfection did the rest. The outer walls came out with a stringy, "spaghetti" texture; mid-fight, an opponent struck Melvin\'s side and their weapon snagged on the loose strands, which wound into their weapon motor, overheated it, and set it on fire. Sometimes the defect is the feature.',
+      "The TPU chassis took multiple hits with only minimal damage, and a print imperfection did the rest. The outer walls came out with a stringy, “spaghetti” texture; mid-fight, an opponent struck Melvin’s side and their weapon snagged on the loose strands, which wound into their weapon motor, overheated it, and set it on fire. Sometimes the defect is the feature.",
   },
   {
     rev: "REV 6",
@@ -243,7 +242,7 @@ export const buildLog: BuildLogEntry[] = [
     photoSrc: "/images/melvin-v6-concept.png",
     photoAspectRatio: "484 / 337",
     body: [
-      "The current build, and the first clean-sheet redesign since the original. Instead of another patch on the existing architecture, V6 is built around a brand-new modular system: subsystems designed to be swapped independently, so a damaged section means replacing a module between matches instead of rebuilding the robot. The same idea changes strategy, since one chassis can run different configurations depending on the opponent: wheels when a matchup calls for speed, shufflers when the weight bonus buys more armor or blade, weapon swaps to counter whatever is across the arena. Every previous rev's lesson feeds into the platform, from V3's cracked bearing holders to V4's energy-absorbing TPU.",
+      "The current build, and the first clean-sheet redesign since the original. Instead of another patch on the existing architecture, V6 is built around a brand-new modular system: subsystems designed to be swapped independently, so a damaged section means replacing a module between matches instead of rebuilding the robot. The same idea changes strategy, since one chassis can run different configurations depending on the opponent: wheels when a matchup calls for speed, shufflers when the weight bonus buys more armor or blade, weapon swaps to counter whatever is across the arena. Every previous rev’s lesson feeds into the platform, from V3’s cracked bearing holders to V4’s energy-absorbing TPU.",
     ],
   },
 ];
@@ -268,7 +267,7 @@ export const experience: ExperienceEntry[] = [
     photoLabel: "Illustrative schematic of a two-channel microfluidic chip with a porous membrane",
     photoSrc: "/images/microfluidic-chip-schematic.svg",
     photoAspect: "square" as const,
-    body: "Undergraduate researcher in Dr. Hyun Jung Kim's lab, working alongside Dr. Domin Koh, Dr. Chao Liu, and Dr. Nam Than on microfluidic organ-on-a-chip devices: small platforms that recreate human organ function, such as the gut, to support biomedical research. Gaining hands-on experience in microfabrication, including photolithography and 3D printing, and applying mechanical design and CAD skills to device development.",
+    body: "Undergraduate researcher in Dr. Hyun Jung Kim’s lab, working alongside Dr. Domin Koh, Dr. Chao Liu, and Dr. Nam Than on microfluidic organ-on-a-chip devices: small platforms that recreate human organ function, such as the gut, to support biomedical research. Gaining hands-on experience in microfabrication, including photolithography and 3D printing, and applying mechanical design and CAD skills to device development.",
     tags: ["Microfluidics", "Organ-on-a-Chip", "Microfabrication", "Photolithography"],
   },
   {
@@ -278,7 +277,7 @@ export const experience: ExperienceEntry[] = [
     photoLabel: "Cottrell production floor, car-hauler trailers on the line",
     photoSrc: "/images/cottrell-floor.jpg",
     photoAspect: "square" as const,
-    body: "Mechanical engineering internship at the world's largest manufacturer of over-the-road auto transport equipment. Redesigned parts in Inventor to cut assembly time 15%, and implemented inspection-driven design fixes that reduced recurring defects 17%. Work also included a round-tube component with slot, through-hole, and bracket-aligned notches, full assembly drawings with exploded views, and technical drawings for a switch from painted to non-skid tape trailer surfaces. All 3D modeling and 2D drafting was in Autodesk Inventor and AutoCAD, both new tools at the time.",
+    body: "Mechanical engineering internship at the world’s largest manufacturer of over-the-road auto transport equipment. Redesigned parts in Inventor, cutting assembly time 15% on targeted components, and proposed design improvements from weekly trailer inspections that reduced recurring defects 17%. Work also included a round-tube component with slot, through-hole, and bracket-aligned notches, full assembly drawings with exploded views, and technical drawings for a switch from painted to non-skid tape trailer surfaces. All 3D modeling and 2D drafting was in Autodesk Inventor and AutoCAD, both new tools at the time.",
     tags: ["Inventor", "AutoCAD", "2D Drafting", "DFM"],
   },
   {
@@ -288,7 +287,7 @@ export const experience: ExperienceEntry[] = [
     photoLabel: "L1 certification rocket, fresh paint in the spray booth",
     photoSrc: "/images/rocket-l1.jpg",
     photoAspect: "tall" as const,
-    body: "Team member on CWRU's student rocketry team. Designed and assembled an L1 certification rocket to NAR (National Association of Rocketry) specifications, and helped with the team's mechanical fabrication work.",
+    body: "Team member on CWRU’s student rocketry team. Designed and assembled an L1 certification rocket to NAR (National Association of Rocketry) specifications, and helped with the team’s mechanical fabrication work.",
     tags: ["Rocketry", "NAR L1 Spec", "Mechanical Fabrication", "Assembly"],
   },
   {
@@ -298,7 +297,7 @@ export const experience: ExperienceEntry[] = [
     photoLabel: "GuardBot amphibious robot lineup on the Stamford shoreline",
     photoSrc: "/images/guardbot-family.jpg",
     photoAspect: "square" as const,
-    body: 'First internship post-high-school. Designed the outer shell for HARV-18, an autonomous amphibious robot with 18" wheels and a near-spherical body for land-to-water transitions, 3D printed in PETG with O-ring grooves for a watertight seal. Kept the print farm running (bed leveling, belt tension, reinstalls) and handled robot teardown/repair/reassembly.',
+    body: "First internship post-high-school. Designed the outer shell for HARV-18, an autonomous amphibious robot with 18″ wheels and a near-spherical body for land-to-water transitions, 3D printed in PETG with O-ring grooves for a watertight seal. Kept the print farm running (bed leveling, belt tension, reinstalls) and handled robot teardown/repair/reassembly.",
     tags: ["3D Printing", "PETG", "Amphibious Robotics", "Maintenance"],
   },
   {
@@ -309,7 +308,7 @@ export const experience: ExperienceEntry[] = [
     photoSrc: "/images/first-robotics-team.jpg",
     photoAspect: "square" as const,
     photoAspectRatio: "1660 / 1370",
-    body: 'Co-founded Darien High School\'s first-ever robotics team in a school culture built around sports and the arts, and got it funded by the board of education. Competed in the 2023 "Charged Up" season as a rookie team, winning the Rookie All-Star Award. Modeled the swerve-drive chassis (pivoted from an initial 4-wheel direct-drive concept) and a pneumatic grabber mechanism in Fusion 360.',
+    body: "Co-founded Darien High School’s first-ever robotics team in a school culture built around sports and the arts, and got it funded by the board of education. Competed in the 2023 “Charged Up” season as a rookie team, winning the Rookie All-Star Award. Modeled the swerve-drive chassis (pivoted from an initial 4-wheel direct-drive concept) and a pneumatic grabber mechanism in Fusion 360.",
     tags: ["FIRST Rookie All-Star Award", "Team Founding", "Swerve Drive", "Fusion 360"],
   },
 ];
@@ -318,8 +317,8 @@ export const about = {
   photoLabel: "3D-printed guitar body, honeycomb infill, clamped up in the shop",
   photoSrc: "/images/guitar-print.jpg",
   paragraphs: [
-    "I'm a Mechanical Engineering student at Case Western Reserve University (Business Management minor), graduating May 2027. CSWA-certified in SolidWorks, bilingual in English and Spanish. The Spanish got a real workout in Fall 2025, studying abroad at Universidad Carlos III de Madrid and serving as Resident Assistant for CWRU's Madrid program. Since Fall 2026 I've been an undergraduate researcher in Dr. Hyun Jung Kim's lab at Cleveland Clinic, applying CAD and microfabrication to microfluidic organ-on-a-chip devices.",
-    "Outside the shop: running my own NHRL combat robotics team as a personal project, lead pianist and drummer at my church, and hands-on in my family's construction business, which means my engineering instincts get tested against real jobsites, not just tolerances on a drawing. Sometimes the worlds collide: the guitar body in the photo is 3D-printed, honeycomb infill and all.",
+    "I’m a Mechanical Engineering student at Case Western Reserve University (Business Management minor), graduating May 2027. CSWA-certified in SolidWorks, bilingual in English and Spanish. The Spanish got a real workout in Fall 2025, studying abroad at Universidad Carlos III de Madrid and serving as Resident Assistant for CWRU’s Madrid program. Since Fall 2026 I’ve been an undergraduate researcher in Dr. Hyun Jung Kim’s lab at Cleveland Clinic, applying CAD and microfabrication to microfluidic organ-on-a-chip devices.",
+    "Outside the shop: running my own NHRL combat robotics team as a personal project, lead pianist and drummer at my church, and hands-on in my family’s construction business, which means my engineering instincts get tested against real jobsites, not just tolerances on a drawing. Sometimes the worlds collide: the guitar body in the photo is 3D-printed, honeycomb infill and all.",
   ],
   skillGroups: [
     {

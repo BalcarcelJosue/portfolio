@@ -5,7 +5,7 @@ export default function Footer() {
     <footer id="contact" className="bg-ink px-6 pt-24 pb-8 text-paper md:px-18">
       <div className="mx-auto max-w-[1180px] pb-14 text-center">
         <h2 className="mb-4 font-display text-[clamp(38px,6vw,72px)] font-bold">
-          Let&apos;s talk.
+          Let’s talk.
         </h2>
         <p className="mb-10 text-lg text-[#A8ACB5]">
           {profile.availability}

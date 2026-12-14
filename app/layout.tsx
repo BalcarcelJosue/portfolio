@@ -25,14 +25,14 @@ export const metadata: Metadata = {
     siteName: "Josué Balcárcel — Portfolio",
     title: "Josué Balcárcel — Mechanical Engineering Portfolio",
     description:
-      "Combat robotics, CAD, and production engineering, documented like a lab notebook.",
+      "Combat robotics, CAD, and manufacturing design, documented like a lab notebook.",
     images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Josué Balcárcel — Mechanical Engineering Portfolio" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Josué Balcárcel — Mechanical Engineering Portfolio",
     description:
-      "Combat robotics, CAD, and production engineering, documented like a lab notebook.",
+      "Combat robotics, CAD, and manufacturing design, documented like a lab notebook.",
     images: ["/og.jpg"],
   },
 };
