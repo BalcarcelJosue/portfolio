@@ -45,6 +45,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="antialiased">
+        <a
+          href="#main"
+          className="sr-only z-1000 bg-ink px-4 py-3 font-mono text-sm text-paper focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+        >
+          Skip to content
+        </a>
         <div className="grain" />
         {children}
       </body>
