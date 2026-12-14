@@ -9,6 +9,8 @@ type PhotoFrameProps = {
   /** Custom CSS aspect-ratio (e.g. "1660 / 1370"); overrides the aspect preset */
   aspectRatio?: string;
   dark?: boolean;
+  /** Load eagerly (use for the image that is visible on first paint) */
+  priority?: boolean;
   className?: string;
 };
 
@@ -27,6 +29,7 @@ export default function PhotoFrame({
   aspect = "square",
   aspectRatio,
   dark = false,
+  priority = false,
   className = "",
 }: PhotoFrameProps) {
   return (
@@ -64,6 +67,7 @@ export default function PhotoFrame({
           src={src}
           alt={label}
           fill
+          priority={priority}
           sizes="(min-width: 768px) 400px, 100vw"
           className="object-cover"
         />

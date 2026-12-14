@@ -1,19 +1,15 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { motion } from "framer-motion";
+import { useEffect, useRef } from "react";
 import PhotoFrame from "./PhotoFrame";
 import { profile, heroSpecs } from "@/lib/content";
 
 export default function Hero() {
   const gridRef = useRef<HTMLDivElement>(null);
-  const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    // Defer one frame so the entrance animation starts after hydration
-    const frame = requestAnimationFrame(() => setReady(true));
     const el = gridRef.current;
-    if (!el) return () => cancelAnimationFrame(frame);
+    if (!el) return;
 
     const handleMove = (e: MouseEvent) => {
       const rect = el.getBoundingClientRect();
@@ -24,10 +20,7 @@ export default function Hero() {
     };
 
     window.addEventListener("mousemove", handleMove);
-    return () => {
-      cancelAnimationFrame(frame);
-      window.removeEventListener("mousemove", handleMove);
-    };
+    return () => window.removeEventListener("mousemove", handleMove);
   }, []);
 
   return (
@@ -57,52 +50,32 @@ export default function Hero() {
 
       <div className="mx-auto grid w-full max-w-[1180px] grid-cols-1 items-center gap-10 px-6 md:grid-cols-[1.15fr_0.85fr] md:px-18">
       <div className="relative z-10">
-        <motion.p
-          initial={{ opacity: 0, y: 8 }}
-          animate={ready ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.5 }}
-          className="mb-5 font-mono text-xs tracking-[0.12em] text-blueprint"
+        <p
+          className="hero-rise mb-5 font-mono text-xs tracking-[0.12em] text-blueprint"
+          style={{ "--rise": "8px", animationDuration: "0.5s" } as React.CSSProperties}
         >
           {profile.eyebrow}
-        </motion.p>
+        </p>
 
         <h1 className="mb-7 font-display text-[clamp(52px,10vw,108px)] leading-[0.95] font-bold tracking-tight text-balance">
-          <motion.span
-            initial={{ opacity: 0, y: 30 }}
-            animate={ready ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-            className="block"
-          >
+          <span className="hero-rise block" style={{ animationDelay: "0.1s" }}>
             {profile.firstName}
-          </motion.span>
-          <motion.span
-            initial={{ opacity: 0, y: 30 }}
-            animate={ready ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
-            className="block"
-          >
+          </span>
+          <span className="hero-rise block" style={{ animationDelay: "0.22s" }}>
             {profile.lastName}
-          </motion.span>
+          </span>
         </h1>
 
-        <motion.p
-          initial={{ opacity: 0, y: 12 }}
-          animate={ready ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.5, delay: 0.4 }}
+        <p
           className="mb-9 max-w-[46ch] text-[clamp(16px,1.6vw,19px)] text-[#3A3D44]"
         >
           {profile.tagline} {profile.subtagline}
-        </motion.p>
+        </p>
 
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={ready ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.5, delay: 0.5 }}
-          className="mb-14 flex flex-wrap gap-4"
-        >
+        <div className="mb-14 flex flex-wrap gap-4">
           <a
             href="#projects"
-            className="group inline-flex items-center gap-2.5 border-[1.5px] border-ink bg-ink px-6 py-3.5 font-mono text-sm tracking-wide text-paper transition-colors hover:border-blueprint hover:bg-blueprint"
+            className="group inline-flex items-center gap-2.5 border-[1.5px] border-ink bg-ink px-6 py-3.5 font-mono text-sm tracking-wide text-paper transition hover:border-blueprint hover:bg-blueprint active:scale-[0.98] active:border-[#163f5c] active:bg-[#163f5c]"
           >
             View the work
             <span className="transition-transform duration-200 group-hover:translate-x-1">
@@ -112,16 +85,13 @@ export default function Hero() {
           <a
             href={profile.resumeUrl}
             target="_blank"
-            className="border-[1.5px] border-ink px-6 py-3.5 font-mono text-sm tracking-wide text-ink transition-colors hover:bg-ink hover:text-paper"
+            className="border-[1.5px] border-ink px-6 py-3.5 font-mono text-sm tracking-wide text-ink transition hover:bg-ink hover:text-paper active:scale-[0.98] active:bg-[#2a2e35] active:text-paper"
           >
             Résumé (PDF)
           </a>
-        </motion.div>
+        </div>
 
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={ready ? { opacity: 1 } : {}}
-          transition={{ duration: 0.6, delay: 0.65 }}
+        <div
           className="flex max-w-[520px] flex-col gap-3.5 border-t border-steel-line pt-6"
         >
           {heroSpecs.map((spec) => (
@@ -132,20 +102,17 @@ export default function Hero() {
               <span className="text-sm text-ink">{spec.value}</span>
             </div>
           ))}
-        </motion.div>
+        </div>
       </div>
 
-      <motion.div
-        initial={{ opacity: 0, scale: 0.96 }}
-        animate={ready ? { opacity: 1, scale: 1 } : {}}
-        transition={{ duration: 0.7, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
-        className="relative z-10 order-first max-w-[280px] justify-self-center md:order-last md:max-w-none md:justify-self-auto"
+      <div
+        className="hero-pop relative z-10 order-first max-w-[280px] justify-self-center md:order-last md:max-w-none md:justify-self-auto"
       >
-        <PhotoFrame label={profile.heroPhotoLabel} src={profile.heroPhotoSrc} aspect="tall" />
+        <PhotoFrame label={profile.heroPhotoLabel} src={profile.heroPhotoSrc} aspect="tall" priority />
         <span className="mt-2.5 block font-mono text-[11px] tracking-wide text-steel-text">
           FIG. 0 — PROFILE
         </span>
-      </motion.div>
+      </div>
       </div>
     </header>
   );
