@@ -1,0 +1,139 @@
+% Josue Balcarcel - resume (Jake's Resume layout). Build: see README.md
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\pagestyle{empty}
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{\vspace{-5pt}\scshape\raggedright\large}{}{0em}{}[\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2.5pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-1pt}}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\Huge Josue Balcarcel} \\ \vspace{1pt}
+  \small 914-313-6642 $|$ \href{mailto:jdb305@case.edu}{jdb305@case.edu} $|$
+  \href{https://www.linkedin.com/in/josuebalcarcel}{linkedin.com/in/josuebalcarcel} $|$
+  Darien, CT \& Cleveland, OH
+\end{center}
+
+\section{Summary}
+\small{Mechanical Engineering student at CWRU with hands-on experience in CAD design, prototyping, and manufacturing across trailer manufacturing, robotics, biomedical research, and combat robotics. Proficient in SolidWorks (CSWA Certified), Fusion 360, Onshape, and AutoCAD. Seeking Summer 2027 internships and co-ops, and full-time roles after May 2027 graduation.}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading{Case Western Reserve University}{Cleveland, OH}
+      {Bachelor of Science in Mechanical Engineering, Minor in Business Management}{Aug 2023 -- May 2027}
+    \resumeSubheading{Universidad Carlos III de Madrid}{Madrid, Spain}
+      {CWRU Global Education Program}{Sep 2025 -- Dec 2025}
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{CAD \& Design:} SolidWorks (CSWA Certified), Fusion 360, Onshape, Autodesk Inventor, AutoCAD, Assembly Design, Drafting \\
+     \textbf{Manufacturing:} 3D Printing (PETG, TPU), CNC Machining, Lathe Operation, Rapid Prototyping, Assembly, GD\&T, Drawing Interpretation, BOM Management, Engineering Change Orders (ECOs) \\
+     \textbf{Electrical Testing:} Oscilloscope, Digital Multimeter, Function Generator, Power Supply \\
+     \textbf{Software \& Programming:} MATLAB, Microsoft Office Suite, Google Workspace \\
+     \textbf{Languages:} English (Native), Spanish (Native)
+    }}
+ \end{itemize}
+ \vspace{-12pt}
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading{Undergraduate Researcher}{Fall 2026 -- Present}
+      {Cleveland Clinic, Dr.\ Hyun Jung Kim Lab}{Cleveland, OH}
+      \resumeItemListStart
+        \resumeItem{Support development of microfluidic organ-on-a-chip devices that recreate human organ function for biomedical research}
+        \resumeItem{Gaining microfabrication experience (photolithography, 3D printing) and applying CAD to device development}
+      \resumeItemListEnd
+    \resumeSubheading{Mechanical / Manufacturing Engineering Intern}{May 2024 -- Aug 2024}
+      {Cottrell Trailers}{Gainesville, GA}
+      \resumeItemListStart
+        \resumeItem{Drafted CAD drawings for trailer components and non-skid tape layouts in AutoCAD, supporting weekly trailer production}
+        \resumeItem{Designed and assembled manufacturable parts in Autodesk Inventor, reducing assembly time by 15\% on targeted components}
+        \resumeItem{Inspected trailers weekly to identify discrepancies and proposed design improvements that reduced recurring defects by 17\%}
+        \resumeItem{Maintained accurate BOMs and executed Engineering Change Orders (ECOs) to keep production documentation current}
+      \resumeItemListEnd
+    \resumeSubheading{Mechanical Engineering Intern}{May 2023 -- Aug 2023}
+      {GuardBot Inc.}{Stamford, CT}
+      \resumeItemListStart
+        \resumeItem{Designed the outer shell of HARV-18, an amphibious robot, 3D printed in PETG with O-ring grooves for a watertight seal}
+        \resumeItem{Created CAD models and production-ready drawings for spherical robots in Fusion 360, supporting prototype integration}
+        \resumeItem{3D printed and post-processed test components, reducing prototype lead time by 13\%; maintained the printer fleet}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeSubheading{B18 Spectre Flat-Twin Motorcycle Engine}{Fall 2026}
+      {EMAE 360 Team Design Project, Onshape}{}
+      \resumeItemListStart
+        \resumeItem{Calculated crankshaft design parameters and modeled a three-main-bearing crankshaft with 180\textdegree{} crankpin phasing in Onshape}
+        \resumeItem{Designed the engine's cylinder head as part of a team flat-twin motorcycle engine design}
+      \resumeItemListEnd
+    \resumeSubheading{Dual-Axis Solar Tracking System}{Jan 2025 -- Apr 2025}
+      {SolidWorks, GD\&T, Prototyping}{}
+      \resumeItemListStart
+        \resumeItem{Co-developed a dual-axis solar tracking system in SolidWorks, increasing solar capture by an estimated 34\% over fixed panels}
+        \resumeItem{Produced GD\&T-compliant technical drawings for mechanical components, including drive assemblies and structural mounts}
+      \resumeItemListEnd
+    \resumeSubheading{NHRL Combat Robotics}{Dec 2022 -- Present}
+      {Team Leader \& Competitor, 3 lb Weight Class}{}
+      \resumeItemListStart
+        \resumeItem{Engineered a 3 lb combat robot in Fusion 360, integrating mechanical design, electronics, and brushless motor systems}
+        \resumeItem{Used rapid prototyping (3D printing, CNC machining) to iterate weapon and chassis designs between competitions}
+      \resumeItemListEnd
+    \resumeSubheading{CASE Rocket Team}{Aug 2023 -- May 2024}
+      {Team Member}{}
+      \resumeItemListStart
+        \resumeItem{Designed and assembled an L1 certification rocket to NAR specifications, contributing to mechanical fabrication}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Leadership \& Involvement}
+  \resumeSubHeadingListStart
+    \resumeSubheading{Resident Assistant}{Sep 2025 -- Dec 2025}
+      {Case Western Reserve University Madrid Program}{Madrid, Spain}
+      \resumeItemListStart
+        \resumeItem{Supported 12 study abroad students as a resource for cultural adjustments and logistics in a bilingual environment}
+      \resumeItemListEnd
+    \resumeSubheading{Lead Pianist \& Drummer}{Jan 2022 -- Present}
+      {IPUL (United Pentecostal Latin American Church)}{}
+      \resumeItemListStart
+        \resumeItem{Volunteer as lead pianist and drummer, coordinating with worship team to deliver weekly services}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\end{document}
