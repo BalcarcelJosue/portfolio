@@ -170,7 +170,7 @@ export const buildLog: BuildLogEntry[] = [
     ],
     detailLabel: "DESIGN PROCESS",
     list: [
-      "Aluminum sheet chassis: light, and easy to cut on my high school’s laser CNC",
+      "Aluminum sheet chassis: light, and easy to cut on my high school’s plasma CNC",
       "Simple rectangular chassis, prioritizing assembly speed over optimization",
       "All components sketched and modeled in Fusion 360",
     ],
@@ -237,7 +237,7 @@ export const buildLog: BuildLogEntry[] = [
     rev: "REV 6",
     title: "Melvin V6",
     status: "in-progress" as BuildLogStatus,
-    statusLabel: "In progress — current build",
+    statusLabel: "In progress — started Fall 2025",
     photoLabel: "Melvin V6 module layout, top view with drive, electronics, and weapon zones",
     photoSrc: "/images/melvin-v6-concept.png",
     photoAspectRatio: "484 / 337",
