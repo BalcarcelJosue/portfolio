@@ -104,7 +104,7 @@ export default function BuildLog() {
                   {entry.body.map((p, idx) => (
                     <p
                       key={idx}
-                      className="mb-4 text-[15px] text-justify text-[#C4C7CE] hyphens-auto last:mb-0"
+                      className="mb-4 text-[15px] text-left text-[#C4C7CE] md:text-justify md:hyphens-auto last:mb-0"
                     >
                       {p}
                     </p>
@@ -130,7 +130,7 @@ export default function BuildLog() {
                   )}
 
                   {entry.detailBody && (
-                    <p className="text-[15px] text-justify text-[#C4C7CE] hyphens-auto">
+                    <p className="text-[15px] text-left text-[#C4C7CE] md:text-justify md:hyphens-auto">
                       {entry.detailBody}
                     </p>
                   )}

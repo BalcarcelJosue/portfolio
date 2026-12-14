@@ -72,7 +72,7 @@ export default function FeaturedProjects() {
 
               <a
                 href={project.linkHref}
-                className="border-b-[1.5px] border-ink pb-0.5 font-mono text-sm text-ink transition-colors hover:border-blueprint hover:text-blueprint"
+                className="inline-block border-b-[1.5px] border-ink pb-0.5 font-mono text-sm text-ink transition hover:border-blueprint hover:text-blueprint active:scale-[0.98] active:border-[#163f5c] active:text-[#163f5c]"
               >
                 {project.linkLabel} {project.draft ? "→" : "↓"}
               </a>

@@ -13,22 +13,28 @@ export default function Footer() {
         <div className="flex flex-wrap justify-center gap-8">
           <a
             href={`mailto:${profile.email}`}
-            className="border-b border-steel pb-1 font-mono text-sm text-paper transition-colors hover:border-hazard hover:text-hazard"
+            className="group -my-2.5 inline-block py-3 font-mono text-sm text-paper transition hover:text-hazard active:scale-[0.98] active:text-[#c98f2c]"
           >
-            {profile.email}
+            <span className="border-b border-steel pb-1 transition-colors group-hover:border-hazard">
+              {profile.email}
+            </span>
           </a>
           <a
             href={profile.linkedin}
-            className="border-b border-steel pb-1 font-mono text-sm text-paper transition-colors hover:border-hazard hover:text-hazard"
+            className="group -my-2.5 inline-block py-3 font-mono text-sm text-paper transition hover:text-hazard active:scale-[0.98] active:text-[#c98f2c]"
           >
-            LinkedIn
+            <span className="border-b border-steel pb-1 transition-colors group-hover:border-hazard">
+              LinkedIn
+            </span>
           </a>
           <a
             href={profile.resumeUrl}
             target="_blank"
-            className="border-b border-steel pb-1 font-mono text-sm text-paper transition-colors hover:border-hazard hover:text-hazard"
+            className="group -my-2.5 inline-block py-3 font-mono text-sm text-paper transition hover:text-hazard active:scale-[0.98] active:text-[#c98f2c]"
           >
-            Résumé (PDF)
+            <span className="border-b border-steel pb-1 transition-colors group-hover:border-hazard">
+              Résumé (PDF)
+            </span>
           </a>
         </div>
       </div>
