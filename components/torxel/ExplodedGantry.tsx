@@ -112,7 +112,8 @@ export default function ExplodedGantry({
   const [visible, setVisible] = useState(false);
   const [ready, setReady] = useState(false);
   const [failed, setFailed] = useState(false);
-  const [playing, setPlaying] = useState(autoPlay);
+  const [playingState, setPlaying] = useState(autoPlay);
+  const startQ = autoPlay ? 0 : clamp(initialExplode);
   // Reduced motion: a still, fully exploded unless told otherwise; the slider moves it.
   const [stillQ, setStillQ] = useState(autoPlay ? 1 : clamp(initialExplode));
 
@@ -127,10 +128,7 @@ export default function ExplodedGantry({
 
   // Reduced motion never auto-plays.
   useEffect(() => {
-    if (reduced) {
-      ctrl.current.playing = false;
-      setPlaying(false);
-    }
+    if (reduced) ctrl.current.playing = false;
   }, [reduced]);
 
   // Track the stage width (labels vs balloons) and whether it's on screen.
@@ -178,6 +176,7 @@ export default function ExplodedGantry({
 
   const compact = width > 0 && width < COMPACT_BELOW;
   const still = reduced === true;
+  const playing = playingState && !still;
   const showScene = reduced !== null && width > 0 && !failed;
 
   const down = (e: PointerEvent) => {
@@ -213,7 +212,11 @@ export default function ExplodedGantry({
         onPointerCancel={up}
         onPointerLeave={up}
       >
-        <div className={`absolute inset-0 transition-opacity duration-700 ease-out ${ready ? "opacity-100" : "opacity-0"}`}>
+        <div
+          className={`absolute inset-0 transition-opacity duration-700 ease-out ${ready ? "opacity-100" : "opacity-0"}`}
+          // The drawing grid fades out toward the edges instead of ending in a hard line.
+          style={{ maskImage: "radial-gradient(ellipse 72% 62% at 50% 52%, #000 58%, transparent 100%)", WebkitMaskImage: "radial-gradient(ellipse 72% 62% at 50% 52%, #000 58%, transparent 100%)" }}
+        >
           {showScene && (
             <WebGLBoundary
               fallback={
@@ -307,7 +310,7 @@ export default function ExplodedGantry({
             </button>
           )}
           <label className={`flex flex-1 items-center gap-3 font-mono text-[11px] tracking-wide uppercase ${t.muted}`}>
-            <span className="shrink-0">Assembled</span>
+            <span className={compact ? "sr-only" : "shrink-0"}>Assembled</span>
             <input
               ref={(el) => {
                 dom.current.slider = el;
@@ -316,13 +319,13 @@ export default function ExplodedGantry({
               min={0}
               max={1000}
               step={1}
-              defaultValue={Math.round((still ? stillQ : ctrl.current.q) * 1000)}
+              defaultValue={Math.round((still ? stillQ : startQ) * 1000)}
               onInput={(e) => setQ(Number((e.target as HTMLInputElement).value) / 1000)}
               onPointerDown={() => !still && pause()}
               aria-label="Explode the machine"
               className={`h-1 min-w-0 flex-1 cursor-pointer ${t.accent}`}
             />
-            <span className="shrink-0">Exploded</span>
+            <span className={compact ? "sr-only" : "shrink-0"}>Exploded</span>
           </label>
         </div>
       )}

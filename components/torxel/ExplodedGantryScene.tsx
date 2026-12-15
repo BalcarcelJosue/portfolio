@@ -1,4 +1,5 @@
 "use client";
+/* eslint-disable react-hooks/immutability -- a three.js frame loop mutates the camera, parts and scratch objects every frame by design (react-three-fiber's standard pattern); nothing here feeds React state. */
 
 /**
  * The 3D half of <ExplodedGantry>. Loaded lazily (next/dynamic, ssr: false) so
@@ -182,9 +183,14 @@ function Director({
       fov: CAM_ASSEMBLED.fov,
     };
     const W = size.width, H = size.height;
-    const free = compact ? W - 24 : W - 2 * (LABEL_W + 40);
-    // At distance 1 the machine needs about 0.97 × the frame height of free width.
-    const zoom = Math.max(compact ? 1.12 : 0.9, (0.97 * H) / Math.max(160, free));
+    // Assembled, no labels show, so the machine can use most of the width; exploded,
+    // it fits between the label columns. At distance 1 the exploded stack needs about
+    // 0.97 × the frame height of free width, the assembled machine about 0.7 ×.
+    const freeA = W - 48;
+    const freeE = compact ? W - 24 : W - 2 * (LABEL_W + 40);
+    const zA = Math.max(compact ? 0.95 : 0.8, (0.7 * H) / Math.max(160, freeA));
+    const zE = Math.max(compact ? 1.12 : 0.9, (0.97 * H) / Math.max(160, freeE));
+    const zoom = zA + (zE - zA) * k;
     for (let i = 0; i < 3; i++) cam.pos[i] = cam.target[i]! + (cam.pos[i]! - cam.target[i]!) * zoom;
     const pc = camera as THREE.PerspectiveCamera;
     camera.position.set(...cam.pos);

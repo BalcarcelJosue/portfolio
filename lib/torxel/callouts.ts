@@ -1,4 +1,4 @@
-import { PART, type PartId } from "./model";
+import { PART, type PartId } from "./parts";
 
 /**
  * Engineering-drawing callouts for the exploded view. `anchor` is a point on the

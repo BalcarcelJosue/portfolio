@@ -14,7 +14,7 @@
  */
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
-import { PART, type PartId } from "./model";
+import { PART, type PartId } from "./parts";
 
 export const GLB_NAME_MAP: Partial<Record<PartId, string>> = {
   [PART.base]: "base_plate",
